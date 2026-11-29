@@ -180,6 +180,18 @@ This engagement demonstrated a complete attack chain against Mediroza Hospital's
 
 The findings highlight a critical gap between perimeter awareness (the organization clearly tried to hide these paths) and actual access control enforcement (none of the paths were properly protected). This is a common but dangerous pattern: obscurity was used as a substitute for authentication. Regular penetration testing, secure coding practices (parameterized queries), strong encryption standards, and proper decommissioning of legacy files are essential to closing these gaps.
 
+EVIDENCES
+<img width="449" height="447" alt="recon" src="https://github.com/user-attachments/assets/92e15d38-cdaf-42a4-a412-7ff2d60e241a" />
+<img width="339" height="132" alt="Capture" src="https://github.com/user-attachments/assets/7fbaa93c-35e7-439e-bbde-3de1ce7611de" />
+<img width="635" height="302" alt="patient login" src="https://github.com/user-attachments/assets/92a011d4-1bdb-4d87-a006-97eee0101664" />
+<img width="656" height="267" alt="lab report download" src="https://github.com/user-attachments/assets/f285ebae-72ad-4513-8b4b-4bbc01365009" />
+<img width="438" height="324" alt="LR1" src="https://github.com/user-attachments/assets/0f3dad48-9cb5-4e50-9a0f-a2ac068c462f" />
+<img width="436" height="304" alt="LR2" src="https://github.com/user-attachments/assets/5eec42f8-57ab-4988-8cba-c439ab779391" />
+<img width="485" height="186" alt="PASS NOT CRACKED" src="https://github.com/user-attachments/assets/645bff65-842e-41fe-a818-3aea6a99cd94" />
+<img width="960" height="540" alt="lab report 3" src="https://github.com/user-attachments/assets/2a8abbe6-bc19-4f15-97bd-f523447c9ff5" />
+<img width="960" height="540" alt="old" src="https://github.com/user-attachments/assets/3efbbba6-f27e-43fd-bfc5-400e91491847" />
+
+
 ---
 
 ## Author
