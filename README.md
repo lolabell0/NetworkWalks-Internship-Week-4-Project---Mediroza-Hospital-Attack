@@ -237,8 +237,8 @@ During Week 4 of my Cybersecurity & Ethical Hacking internship, I carried out a 
 This engagement demonstrated a complete attack chain against Mediroza Hospital's web infrastructure — from passive reconnaissance (`robots.txt` disclosure), through active exploitation (SQL injection authentication bypass), to sensitive data extraction (patient lab reports) and further escalation (unrestricted access to staff salary and shareholder data).
 
 The findings highlight a critical gap between perimeter awareness (the organization clearly tried to hide these paths) and actual access control enforcement (none of the paths were properly protected). This is a common but dangerous pattern: obscurity was used as a substitute for authentication. Regular penetration testing, secure coding practices (parameterized queries), strong encryption standards, and proper decommissioning of legacy files are essential to closing these gaps.
-
 EVIDENCES
+
 <img width="449" height="447" alt="recon" src="https://github.com/user-attachments/assets/92e15d38-cdaf-42a4-a412-7ff2d60e241a" />
 <img width="339" height="132" alt="Capture" src="https://github.com/user-attachments/assets/7fbaa93c-35e7-439e-bbde-3de1ce7611de" />
 <img width="635" height="302" alt="patient login" src="https://github.com/user-attachments/assets/92a011d4-1bdb-4d87-a006-97eee0101664" />
